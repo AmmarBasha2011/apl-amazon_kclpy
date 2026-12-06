@@ -1,0 +1,20 @@
+{
+  "name": "amazon_kclpy",
+  "package": "amazon_kclpy",
+  "version": "1.0.0",
+  "title": "مكتبة amazon_kclpy — مكتبة amazon_kclpy للغة APL للغة APL",
+  "description": "مكتبة amazon_kclpy للغة APL. كلمات عربية للغة APL تلف حزمة amazon_kclpy.",
+  "entry": "amazon_kclpy_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "amazon_kclpy"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "amazon_kclpy"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-amazon_kclpy"
+}
