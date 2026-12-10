@@ -3,7 +3,7 @@
  "package": "amazon_kclpy",
  "version": "1.0.0",
  "title": "مكتبة amazon_kclpy للغة APL",
- "description": "مكتبة amazon_kclpy للغة APL. كلمات عربية للغة APL تلف حزمة amazon_kclpy.",
+ "description": "التعامل مع Kinesis MultiLangDaemon بأسماء عربية: فك الرسائل وتوزيعها، وأخطاء نقاط التحقق.",
  "entry": "amazon_kclpy_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
